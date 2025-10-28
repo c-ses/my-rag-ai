@@ -1,0 +1,9 @@
+CREATE TABLE `llm_config` (
+  `id` INT AUTO_INCREMENT PRIMARY KEY COMMENT '主键',
+  `name` VARCHAR(50) NOT NULL COMMENT '模型名称',
+  `base_url` VARCHAR(200) NOT NULL COMMENT '接口地址',
+  `api_key` VARCHAR(200) DEFAULT NULL COMMENT '接口密钥',
+  `model` VARCHAR(100) DEFAULT NULL COMMENT '模型标识，如 gpt-4o、glm-4 等',
+  `enable` TINYINT(1) DEFAULT 1 COMMENT '是否启用 1启用 0禁用',
+  `remark` VARCHAR(200) DEFAULT NULL COMMENT '备注说明'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='大模型配置表';

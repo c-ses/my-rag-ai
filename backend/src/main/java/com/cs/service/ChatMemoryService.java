@@ -1,0 +1,13 @@
+package com.cs.service;
+
+import com.cs.entity.ChatMemory;
+import com.baomidou.mybatisplus.extension.service.IService;
+
+/**
+* @author cs
+* @description 针对表【chat_memory】的数据库操作Service
+* @createDate 2025-10-26 23:23:16
+*/
+public interface ChatMemoryService extends IService<ChatMemory> {
+
+}
